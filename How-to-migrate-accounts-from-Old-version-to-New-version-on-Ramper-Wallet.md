@@ -1,6 +1,6 @@
 Ramper Mobile Wallet has upgraded to the key management system V2 since **Version 2.0.0**. For users with existing accounts in the Old version (V1 system), migration to the New version (V2 system) before **December 31, 2024** is a must.
 About Ramper V2 - Embedded Multi-Party Computation (EMPC), read more [HERE](https://ramper.link/ramper-v2-embedded-multi-party-computation-empc).
-**# Migration guidelines**
+# Migration guidelines
 **Step 1:** Make sure your Ramper Wallet application is from **Version 2.0.0 or higher**
 **Step 2:** Log in existing account (Old version) to New version
 * Click the wallet icon at top right corner of home screen
